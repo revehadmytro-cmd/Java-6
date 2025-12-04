@@ -1,0 +1,16 @@
+
+*.class
+bin/
+out/
+build/
+
+
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+
+.DS_Store
+Thumbs.db
